@@ -1,0 +1,15 @@
+# Core
+numpy
+scipy
+scikit-learn
+matplotlib
+joblib
+
+# Light-curve access, period search, transit modelling, MCMC
+lightkurve
+astropy
+batman-package
+emcee
+
+# On managed systems (e.g. system Python on Debian/Ubuntu), install with:
+#   pip install -r requirements.txt --break-system-packages

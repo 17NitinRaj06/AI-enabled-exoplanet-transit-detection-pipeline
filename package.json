@@ -1,0 +1,17 @@
+{
+  "name": "exoplanet-pipeline-report",
+  "version": "1.0.0",
+  "description": "Generates the Word (.docx) technical report for the AI-enabled exoplanet transit detection pipeline.",
+  "private": true,
+  "main": "scripts/make_report.js",
+  "scripts": {
+    "report": "node scripts/make_report.js"
+  },
+  "dependencies": {
+    "docx": "^8.5.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,54 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---- Node (make_report.js / docx) ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ---- exoplanet_pipeline generated artifacts ----
+# Keep the outputs/ directory in git, but not the files it fills up with
+# (trained models, plots, feature dumps, reports) on every run.
+outputs/*
+!outputs/.gitkeep
+
+*.joblib
+*.npz
+*.png
+*.docx
+results.json
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Secrets / env ----
+.env
+.env.*
